@@ -1,0 +1,2181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurevion Global Pvt. Ltd. | International Customer Support & BPO Solutions</title>
+<meta name="description" content="Aurevion Global Private Limited - Leading BPO and customer support solutions. Registered in Uttar Pradesh, India. CIN: U62090UP2026PTC244251">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0a1628;
+    --navy-mid: #112240;
+    --blue: #1a4b8c;
+    --blue-light: #2563b0;
+    --gold: #c9963a;
+    --gold-light: #e8b55a;
+    --white: #ffffff;
+    --off-white: #f7f8fc;
+    --gray-light: #e8eaf0;
+    --gray: #8892a4;
+    --text: #1a1f2e;
+    --text-muted: #5a6478;
+    --accent: #00b4d8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: 'Syne', sans-serif;
+    line-height: 1.2;
+  }
+
+  /* ===== NAVBAR ===== */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: rgba(10, 22, 40, 0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201, 150, 58, 0.2);
+    transition: all 0.3s;
+  }
+
+  .nav-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    height: 70px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  .logo-mark {
+    width: 42px; height: 42px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--navy);
+  }
+
+  .logo-text {
+    display: flex; flex-direction: column;
+  }
+
+  .logo-name {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    color: var(--white);
+    letter-spacing: 0.5px;
+  }
+
+  .logo-sub {
+    font-size: 10px;
+    color: var(--gold);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--gold-light); }
+
+  .nav-cta {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light)) !important;
+    color: var(--navy) !important;
+    padding: 10px 22px !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+  }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 4px;
+  }
+
+  .hamburger span {
+    width: 24px; height: 2px;
+    background: var(--white);
+    border-radius: 2px;
+    transition: 0.3s;
+  }
+
+  /* ===== HERO ===== */
+  #home {
+    min-height: 100vh;
+    background: var(--navy);
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 80% 50% at 70% 50%, rgba(26,75,140,0.4) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 10% 80%, rgba(201,150,58,0.15) 0%, transparent 60%);
+  }
+
+  .hero-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(201,150,58,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,150,58,0.05) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .hero-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    padding-top: 70px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(201,150,58,0.15);
+    border: 1px solid rgba(201,150,58,0.3);
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-badge::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.5); }
+  }
+
+  .hero h1 {
+    font-size: clamp(2.4rem, 4vw, 3.6rem);
+    color: var(--white);
+    margin-bottom: 1.5rem;
+    line-height: 1.15;
+  }
+
+  .hero h1 span {
+    color: var(--gold-light);
+    display: block;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
+    max-width: 480px;
+    font-weight: 300;
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--navy);
+    padding: 14px 32px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    font-family: 'Syne', sans-serif;
+    transition: all 0.3s;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(201,150,58,0.4);
+  }
+
+  .btn-outline {
+    border: 1.5px solid rgba(255,255,255,0.3);
+    color: var(--white);
+    padding: 13px 32px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+
+  .btn-outline:hover {
+    border-color: var(--gold);
+    color: var(--gold-light);
+    background: rgba(201,150,58,0.08);
+  }
+
+  .hero-visual {
+    position: relative;
+  }
+
+  .hero-card-stack {
+    position: relative;
+    height: 420px;
+  }
+
+  .stat-card {
+    position: absolute;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    padding: 1.5rem;
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .stat-card:nth-child(2) { animation-delay: -2s; }
+  .stat-card:nth-child(3) { animation-delay: -4s; }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .stat-card.main {
+    top: 40px; left: 0; right: 0;
+    background: rgba(26,75,140,0.5);
+    border-color: rgba(201,150,58,0.3);
+    padding: 2rem;
+  }
+
+  .stat-card.small-1 {
+    bottom: 80px; right: -20px;
+    width: 180px;
+    background: rgba(201,150,58,0.15);
+    border-color: rgba(201,150,58,0.3);
+  }
+
+  .stat-card.small-2 {
+    bottom: 20px; left: -20px;
+    width: 200px;
+    background: rgba(0,180,216,0.15);
+    border-color: rgba(0,180,216,0.3);
+  }
+
+  .stat-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--gold-light);
+  }
+
+  .stat-label {
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+    margin-top: 4px;
+  }
+
+  .services-grid-mini {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 1rem;
+  }
+
+  .service-pill {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.8);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .service-pill-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--gold);
+    flex-shrink: 0;
+  }
+
+  /* ===== TRUST BAR ===== */
+  .trust-bar {
+    background: var(--navy-mid);
+    border-top: 1px solid rgba(201,150,58,0.15);
+    border-bottom: 1px solid rgba(201,150,58,0.15);
+    padding: 1.2rem 0;
+  }
+
+  .trust-bar-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255,255,255,0.6);
+    font-size: 13px;
+  }
+
+  .trust-icon {
+    width: 32px; height: 32px;
+    background: rgba(201,150,58,0.15);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+  }
+
+  /* ===== SECTION BASE ===== */
+  section { padding: 100px 0; }
+
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .section-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+  }
+
+  .section-title {
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    color: var(--text);
+    margin-bottom: 1.2rem;
+  }
+
+  .section-title.light { color: var(--white); }
+
+  .section-sub {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    max-width: 580px;
+    font-weight: 300;
+  }
+
+  .section-sub.light { color: rgba(255,255,255,0.6); }
+
+  .text-center { text-align: center; }
+  .text-center .section-sub { margin: 0 auto; }
+
+  /* ===== ABOUT ===== */
+  #about { background: var(--off-white); }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  .about-visual {
+    position: relative;
+  }
+
+  .about-img-box {
+    background: linear-gradient(135deg, var(--navy), var(--blue));
+    border-radius: 20px;
+    padding: 2.5rem;
+    color: white;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-img-box::before {
+    content: '';
+    position: absolute;
+    top: -50px; right: -50px;
+    width: 200px; height: 200px;
+    background: rgba(201,150,58,0.15);
+    border-radius: 50%;
+  }
+
+  .company-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  .info-chip {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 10px;
+    padding: 12px;
+  }
+
+  .info-chip-label {
+    font-size: 10px;
+    color: var(--gold-light);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .info-chip-val {
+    font-size: 14px;
+    font-weight: 500;
+    color: white;
+  }
+
+  .about-float-card {
+    position: absolute;
+    bottom: -20px; right: -20px;
+    background: white;
+    border-radius: 14px;
+    padding: 1.2rem 1.5rem;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+    border-left: 4px solid var(--gold);
+  }
+
+  .directors-list { margin-top: 1rem; }
+
+  .director-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--gray-light);
+  }
+
+  .director-avatar {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--blue), var(--navy));
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    color: white;
+  }
+
+  .director-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  .director-title {
+    font-size: 12px;
+    color: var(--gray);
+  }
+
+  .values-list {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .value-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .value-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--gold);
+    margin-top: 7px;
+    flex-shrink: 0;
+  }
+
+  .value-item h4 {
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 3px;
+  }
+
+  .value-item p {
+    font-size: 13px;
+    color: var(--text-muted);
+    font-weight: 300;
+  }
+
+  /* ===== STATS ===== */
+  .stats-section {
+    background: linear-gradient(135deg, var(--navy), var(--blue));
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stats-section::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(201,150,58,0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,150,58,0.07) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .stat-item {
+    text-align: center;
+    padding: 2rem;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    background: rgba(255,255,255,0.05);
+    transition: all 0.3s;
+  }
+
+  .stat-item:hover {
+    background: rgba(255,255,255,0.08);
+    border-color: rgba(201,150,58,0.4);
+    transform: translateY(-4px);
+  }
+
+  .stat-number {
+    font-family: 'Syne', sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--gold-light);
+    display: block;
+    line-height: 1;
+  }
+
+  .stat-label-text {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    margin-top: 8px;
+  }
+
+  /* ===== SERVICES ===== */
+  #services { background: var(--white); }
+
+  .services-tabs {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+  }
+
+  .tab-btn {
+    padding: 10px 22px;
+    border-radius: 8px;
+    border: 1.5px solid var(--gray-light);
+    background: white;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-muted);
+    transition: all 0.2s;
+  }
+
+  .tab-btn.active, .tab-btn:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+    background: rgba(26,75,140,0.05);
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    background: var(--off-white);
+    border: 1px solid var(--gray-light);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s;
+  }
+
+  .service-card:hover {
+    box-shadow: 0 12px 40px rgba(26,75,140,0.1);
+    border-color: rgba(26,75,140,0.2);
+    transform: translateY(-4px);
+  }
+
+  .service-card:hover::after { transform: scaleX(1); }
+
+  .service-icon {
+    width: 52px; height: 52px;
+    background: linear-gradient(135deg, rgba(26,75,140,0.1), rgba(201,150,58,0.1));
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px;
+    margin-bottom: 1.2rem;
+  }
+
+  .service-card h3 {
+    font-size: 17px;
+    color: var(--text);
+    margin-bottom: 0.6rem;
+  }
+
+  .service-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  .service-card .learn-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 1rem;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue);
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  /* ===== INDUSTRIES ===== */
+  #industries { background: var(--off-white); }
+
+  .industries-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.2rem;
+  }
+
+  .industry-card {
+    background: white;
+    border: 1px solid var(--gray-light);
+    border-radius: 14px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.3s;
+    cursor: default;
+  }
+
+  .industry-card:hover {
+    box-shadow: 0 8px 30px rgba(26,75,140,0.1);
+    border-color: var(--blue);
+    transform: translateY(-3px);
+  }
+
+  .industry-icon {
+    font-size: 2.2rem;
+    margin-bottom: 0.8rem;
+    display: block;
+  }
+
+  .industry-card h4 {
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 0.5rem;
+  }
+
+  .industry-card p {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  /* ===== WHY CHOOSE US ===== */
+  #why { background: var(--navy); }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .why-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: all 0.3s;
+  }
+
+  .why-card:hover {
+    background: rgba(255,255,255,0.07);
+    border-color: rgba(201,150,58,0.3);
+  }
+
+  .why-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .why-card h3 {
+    font-size: 17px;
+    color: white;
+    margin-bottom: 0.6rem;
+  }
+
+  .why-card p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  /* ===== CAREERS ===== */
+  #careers { background: white; }
+
+  .careers-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+    margin-top: 3rem;
+  }
+
+  .job-listing {
+    background: var(--off-white);
+    border: 1px solid var(--gray-light);
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s;
+    cursor: default;
+  }
+
+  .job-listing:hover {
+    border-color: var(--blue);
+    box-shadow: 0 6px 20px rgba(26,75,140,0.08);
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.8rem;
+  }
+
+  .job-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    color: var(--text);
+  }
+
+  .job-badge {
+    background: rgba(26,75,140,0.1);
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+  }
+
+  .job-meta {
+    display: flex;
+    gap: 1rem;
+    font-size: 13px;
+    color: var(--gray);
+    margin-bottom: 0.5rem;
+  }
+
+  .job-desc {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    font-weight: 300;
+    margin-bottom: 1rem;
+  }
+
+  .apply-btn {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.2s;
+    cursor: pointer;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .apply-btn:hover { background: var(--blue-light); }
+
+  .apply-form-box {
+    background: linear-gradient(135deg, var(--navy), var(--blue));
+    border-radius: 20px;
+    padding: 2.5rem;
+    color: white;
+    position: sticky;
+    top: 90px;
+  }
+
+  .form-group {
+    margin-bottom: 1.2rem;
+  }
+
+  .form-label {
+    display: block;
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+
+  .form-input {
+    width: 100%;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 8px;
+    padding: 11px 14px;
+    color: white;
+    font-size: 14px;
+    font-family: 'DM Sans', sans-serif;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .form-input:focus { border-color: var(--gold); }
+
+  .form-input::placeholder { color: rgba(255,255,255,0.35); }
+
+  .form-input option { background: var(--navy); color: white; }
+
+  /* ===== TESTIMONIALS ===== */
+  #testimonials { background: var(--off-white); }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .testi-card {
+    background: white;
+    border: 1px solid var(--gray-light);
+    border-radius: 16px;
+    padding: 2rem;
+    position: relative;
+  }
+
+  .quote-mark {
+    font-size: 4rem;
+    color: var(--gold-light);
+    opacity: 0.3;
+    font-family: Georgia, serif;
+    line-height: 0.8;
+    margin-bottom: 0.5rem;
+  }
+
+  .testi-text {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.8;
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+  }
+
+  .testi-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .testi-avatar {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--blue), var(--navy));
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+  }
+
+  .testi-name {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text);
+  }
+
+  .testi-role {
+    font-size: 12px;
+    color: var(--gray);
+  }
+
+  .stars {
+    color: var(--gold);
+    font-size: 13px;
+    margin-bottom: 0.8rem;
+  }
+
+  /* ===== CONTACT ===== */
+  #contact { background: var(--navy); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .contact-info h3 {
+    font-size: 1.8rem;
+    color: white;
+    margin-bottom: 1rem;
+  }
+
+  .contact-info p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.8;
+    font-weight: 300;
+    margin-bottom: 2rem;
+  }
+
+  .contact-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 1.2rem;
+  }
+
+  .contact-detail-icon {
+    width: 40px; height: 40px;
+    background: rgba(201,150,58,0.15);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .contact-detail-text {
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+  }
+
+  .contact-detail-label {
+    font-size: 11px;
+    color: var(--gold);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+
+  .contact-form-box {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+  }
+
+  .contact-form-box .form-input {
+    background: var(--off-white);
+    border: 1px solid var(--gray-light);
+    color: var(--text);
+  }
+
+  .contact-form-box .form-input:focus { border-color: var(--blue); }
+  .contact-form-box .form-input::placeholder { color: var(--gray); }
+  .contact-form-box .form-label { color: var(--text-muted); }
+
+  textarea.form-input {
+    resize: vertical;
+    min-height: 120px;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--navy-mid);
+    border-top: 1px solid rgba(201,150,58,0.15);
+    padding: 4rem 0 2rem;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+  }
+
+  .footer-col h5 {
+    font-size: 13px;
+    color: var(--gold-light);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+  }
+
+  .footer-col p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.8;
+    font-weight: 300;
+  }
+
+  .footer-col ul { list-style: none; }
+
+  .footer-col ul li {
+    margin-bottom: 0.6rem;
+  }
+
+  .footer-col ul li a {
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+  }
+
+  .footer-col ul li a:hover { color: var(--gold-light); }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .footer-bottom p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.35);
+  }
+
+  .footer-legal {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  .footer-legal a {
+    font-size: 13px;
+    color: rgba(255,255,255,0.35);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-legal a:hover { color: var(--gold-light); }
+
+  .cin-badge {
+    background: rgba(201,150,58,0.1);
+    border: 1px solid rgba(201,150,58,0.2);
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-size: 11px;
+    color: var(--gold);
+    font-family: monospace;
+    letter-spacing: 0.5px;
+    margin-top: 1rem;
+    display: inline-block;
+  }
+
+  /* ===== WHATSAPP FLOAT ===== */
+  .whatsapp-btn {
+    position: fixed;
+    bottom: 2rem; right: 2rem;
+    z-index: 999;
+    width: 56px; height: 56px;
+    background: #25d366;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(37,211,102,0.4);
+    transition: all 0.3s;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .whatsapp-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 30px rgba(37,211,102,0.5);
+  }
+
+  /* ===== SCROLL TOP ===== */
+  .scroll-top {
+    position: fixed;
+    bottom: 5.5rem; right: 2rem;
+    z-index: 999;
+    width: 44px; height: 44px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(201,150,58,0.4);
+    transition: all 0.3s;
+    opacity: 0;
+    pointer-events: none;
+    border: none;
+    color: var(--navy);
+  }
+
+  .scroll-top.visible { opacity: 1; pointer-events: auto; }
+  .scroll-top:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+  /* ===== CTA SECTION ===== */
+  .cta-section {
+    background: linear-gradient(135deg, var(--gold), #d4a444);
+    padding: 80px 0;
+    text-align: center;
+  }
+
+  .cta-section h2 {
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    color: var(--navy);
+    margin-bottom: 1rem;
+  }
+
+  .cta-section p {
+    font-size: 1.1rem;
+    color: rgba(10,22,40,0.7);
+    margin-bottom: 2rem;
+    font-weight: 300;
+  }
+
+  .btn-dark {
+    background: var(--navy);
+    color: white;
+    padding: 14px 36px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    font-family: 'Syne', sans-serif;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+
+  .btn-dark:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(10,22,40,0.3);
+  }
+
+  /* ===== ANIMATIONS ===== */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ===== SUCCESS MESSAGE ===== */
+  .success-msg {
+    display: none;
+    background: rgba(0,200,100,0.15);
+    border: 1px solid rgba(0,200,100,0.3);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    font-size: 14px;
+    color: #00c864;
+    margin-top: 1rem;
+  }
+
+  /* ===== MOBILE ===== */
+  @media (max-width: 900px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 2rem; }
+    .hero-visual { display: none; }
+    .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .industries-grid { grid-template-columns: repeat(2, 1fr); }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .why-grid { grid-template-columns: 1fr 1fr; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .careers-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .about-float-card { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .industries-grid { grid-template-columns: 1fr 1fr; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .why-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    section { padding: 60px 0; }
+  }
+
+  /* Mobile nav */
+  .mobile-nav {
+    display: none;
+    position: fixed;
+    top: 70px; left: 0; right: 0; bottom: 0;
+    background: rgba(10,22,40,0.98);
+    z-index: 999;
+    flex-direction: column;
+    padding: 2rem;
+    gap: 1rem;
+  }
+
+  .mobile-nav.open { display: flex; }
+
+  .mobile-nav a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .active-nav { color: var(--gold-light) !important; }
+
+  /* timeline */
+  .timeline { position: relative; margin: 3rem 0; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px; top: 0; bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--gold), var(--blue));
+  }
+  .timeline-item {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    padding-left: 60px;
+    position: relative;
+  }
+  .timeline-dot {
+    position: absolute;
+    left: 12px; top: 8px;
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    background: var(--gold);
+    border: 3px solid white;
+    box-shadow: 0 0 0 3px var(--gold);
+  }
+  .timeline-year {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.4rem;
+    color: var(--gold);
+    min-width: 60px;
+  }
+  .timeline-content h4 { font-size: 16px; color: var(--text); margin-bottom: 4px; }
+  .timeline-content p { font-size: 14px; color: var(--text-muted); font-weight: 300; }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <div class="logo-mark">AG</div>
+      <div class="logo-text">
+        <span class="logo-name">Aurevion Global</span>
+        <span class="logo-sub">Private Limited</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#industries">Industries</a></li>
+      <li><a href="#careers">Careers</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#home" onclick="toggleNav()">Home</a>
+  <a href="#about" onclick="toggleNav()">About Us</a>
+  <a href="#services" onclick="toggleNav()">Services</a>
+  <a href="#industries" onclick="toggleNav()">Industries</a>
+  <a href="#careers" onclick="toggleNav()">Careers</a>
+  <a href="#testimonials" onclick="toggleNav()">Testimonials</a>
+  <a href="#contact" onclick="toggleNav()">Contact Us</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="hero">
+      <div class="hero-badge">Now Serving Global Markets</div>
+      <h1>24/7 Global Customer Support <span>Solutions Redefined</span></h1>
+      <p>Aurevion Global delivers premium BPO and customer experience services — helping businesses in the USA, UK, Canada, Australia & beyond achieve outstanding results.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Get a Free Quote</a>
+        <a href="#services" class="btn-outline">Our Services →</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="stat-card main">
+          <div style="font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:700;color:white;margin-bottom:1rem;">Core Services</div>
+          <div class="services-grid-mini">
+            <div class="service-pill"><div class="service-pill-dot"></div>Inbound Support</div>
+            <div class="service-pill"><div class="service-pill-dot"></div>Outbound Calling</div>
+            <div class="service-pill"><div class="service-pill-dot"></div>Technical Help</div>
+            <div class="service-pill"><div class="service-pill-dot"></div>Lead Generation</div>
+            <div class="service-pill"><div class="service-pill-dot"></div>Live Chat</div>
+            <div class="service-pill"><div class="service-pill-dot"></div>Back Office</div>
+          </div>
+        </div>
+        <div class="stat-card small-1">
+          <div class="stat-num">95%</div>
+          <div class="stat-label">Customer Satisfaction</div>
+        </div>
+        <div class="stat-card small-2">
+          <div class="stat-num">24/7</div>
+          <div class="stat-label">Round-the-Clock Support</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="trust-item"><div class="trust-icon">🏢</div> CIN: U62090UP2026PTC244251</div>
+    <div class="trust-item"><div class="trust-icon">✅</div> MCA Registered Company</div>
+    <div class="trust-item"><div class="trust-icon">📍</div> Bhavya Tower, Lucknow, UP</div>
+    <div class="trust-item"><div class="trust-icon">🌍</div> Serving Global Clients</div>
+    <div class="trust-item"><div class="trust-icon">🔒</div> ISO-Ready Operations</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual fade-in">
+        <div class="about-img-box">
+          <div style="font-size:12px;color:var(--gold-light);letter-spacing:2px;text-transform:uppercase;margin-bottom:0.5rem;">Officially Registered</div>
+          <h3 style="font-size:1.6rem;color:white;margin-bottom:0.5rem;">Aurevion Global Pvt. Ltd.</h3>
+          <p style="font-size:14px;color:rgba(255,255,255,0.6);font-weight:300;">Incorporated under the Companies Act, 2013. Registered with the Ministry of Corporate Affairs, Government of India.</p>
+          <div class="company-info-grid">
+            <div class="info-chip">
+              <div class="info-chip-label">Date of Incorporation</div>
+              <div class="info-chip-val">16 Feb, 2026</div>
+            </div>
+            <div class="info-chip">
+              <div class="info-chip-label">Company Status</div>
+              <div class="info-chip-val">🟢 Active</div>
+            </div>
+            <div class="info-chip">
+              <div class="info-chip-label">Class</div>
+              <div class="info-chip-val">Private Limited</div>
+            </div>
+            <div class="info-chip">
+              <div class="info-chip-label">RoC</div>
+              <div class="info-chip-val">Uttar Pradesh I</div>
+            </div>
+            <div class="info-chip" style="grid-column:1/-1;">
+              <div class="info-chip-label">CIN Number</div>
+              <div class="info-chip-val" style="font-family:monospace;font-size:13px;">U62090UP2026PTC244251</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-float-card">
+          <div style="font-size:12px;color:var(--gray);margin-bottom:0.8rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;">Board of Directors</div>
+          <div class="directors-list">
+            <div class="director-row">
+              <div class="director-avatar">PS</div>
+              <div>
+                <div class="director-name">Prajjwal Savita</div>
+                <div class="director-title">Director · DIN 09356730</div>
+              </div>
+            </div>
+            <div class="director-row" style="border-bottom:none;">
+              <div class="director-avatar">AS</div>
+              <div>
+                <div class="director-name">Anushka Sharma</div>
+                <div class="director-title">Director · DIN 09356731</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-in">
+        <span class="section-label">About Us</span>
+        <h2 class="section-title">Driven by Purpose.<br>Powered by People.</h2>
+        <p class="section-sub">Aurevion Global Private Limited is a forward-thinking BPO and customer engagement company, headquartered in Lucknow, Uttar Pradesh. We deliver intelligent, scalable support solutions to businesses across the globe.</p>
+        <div class="values-list">
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <div>
+              <h4>Our Mission</h4>
+              <p>To empower businesses with exceptional outsourcing solutions that drive growth and customer delight.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <div>
+              <h4>Our Vision</h4>
+              <p>To be India's most trusted global BPO brand — recognized for quality, integrity and innovation.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <div>
+              <h4>Integrity</h4>
+              <p>Transparent operations and ethical business practices at every level.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-dot"></div>
+            <div>
+              <h4>Excellence</h4>
+              <p>Relentless pursuit of quality in every interaction and deliverable.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:2rem;">
+          <div style="font-size:13px;font-weight:600;color:var(--text-muted);letter-spacing:1px;text-transform:uppercase;margin-bottom:1.2rem;">Company Timeline</div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <div class="timeline-year">Feb 2026</div>
+              </div>
+              <div class="timeline-content">
+                <h4>Company Founded</h4>
+                <p>Aurevion Global Pvt. Ltd. incorporated at Bhavya Tower, Lucknow, UP.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <div class="timeline-year">2026</div>
+              </div>
+              <div class="timeline-content">
+                <h4>Global Operations Launched</h4>
+                <p>Onboarded first international clients in USA, UK & Canada markets.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <div class="timeline-year">2027</div>
+              </div>
+              <div class="timeline-content">
+                <h4>Expansion Phase</h4>
+                <p>Scaling teams, entering new industry verticals and expanding service offerings.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-section" style="padding:80px 0;">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item fade-in">
+        <span class="stat-number" data-target="100">0</span><span style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--gold-light);">+</span>
+        <div class="stat-label-text">Trained Agents</div>
+      </div>
+      <div class="stat-item fade-in">
+        <span class="stat-number" data-target="50">0</span><span style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--gold-light);">+</span>
+        <div class="stat-label-text">Global Clients</div>
+      </div>
+      <div class="stat-item fade-in">
+        <span class="stat-number" data-target="10">0</span><span style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--gold-light);">+</span>
+        <div class="stat-label-text">Countries Served</div>
+      </div>
+      <div class="stat-item fade-in">
+        <span class="stat-number" data-target="95">0</span><span style="font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--gold-light);">%</span>
+        <div class="stat-label-text">Satisfaction Rate</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:3rem;">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title">End-to-End BPO Services</h2>
+      <p class="section-sub">From inbound customer care to complex back-office operations — we cover the full spectrum of business process outsourcing.</p>
+    </div>
+    <div class="services-tabs">
+      <button class="tab-btn active" onclick="filterServices('all', this)">All Services</button>
+      <button class="tab-btn" onclick="filterServices('inbound', this)">Inbound</button>
+      <button class="tab-btn" onclick="filterServices('outbound', this)">Outbound</button>
+      <button class="tab-btn" onclick="filterServices('digital', this)">Digital</button>
+      <button class="tab-btn" onclick="filterServices('backoffice', this)">Back Office</button>
+    </div>
+    <div class="services-grid" id="servicesGrid">
+      <div class="service-card fade-in" data-cat="inbound">
+        <div class="service-icon">📞</div>
+        <h3>Inbound Customer Support</h3>
+        <p>24/7 professional inbound call handling — queries, complaints, order support and account management for your customers worldwide.</p>
+        <a class="learn-more" href="#contact">Get Quote →</a>
+      </div>
+      <div class="service-card fade-in" data-cat="outbound">
+        <div class="service-icon">📣</div>
+        <h3>Outbound Calling</h3>
+        <p>Strategic outbound campaigns for sales, lead qualification, follow-ups and customer reactivation — handled by trained specialists.</p>
+        <a class="learn-more" href="#contact">Get Quote →</a>
+      </div>
+      <div class="service-card fade-in" data-cat="inbound">
+        <div class="service-icon">🛠️</div>
+        <h3>Technical Support</h3>
+        <p>Tier 1 and Tier 2 technical assistance — troubleshooting, help desk, software/hardware support across multiple channels.</p>
+        <a class="learn-more" href="#contact">Get Quote →</a>
+      </div>
+      <div class="service-card fade-in" data-cat="digital">
+        <div class="service-icon">✉️</div>
+        <h3>Email Support</h3>
+        <p>Timely, professional email handling with quick turnaround — maintaining brand tone and ensuring high resolution rates.</p>
+        <a class="learn-more" href="#contact">Get Quote →</a>
+      </div>
+      <div class="service-card fade-in" data-cat="digital">
+        <div class="service-icon">💬</div>
+        <h3>Live Chat Support</h3>
+        <p>Real-time chat agents for your website and apps — improving conversion rates, reducing cart abandonment and boosting satisfaction.</p>
+        <a class="learn-more" href="#contact">Get Quote →</a>
+      </div>
+      <div class="service-card fade-in" data-cat="outbound">
+        <div class="service-icon">🎯</div>
+        <h3>Lead Generation</h3>
+        <p>Targeted B2B and B2C lead generation campaigns — prospecting, qualifying and delivering sales-ready leads directly to your pipeline.</p>
+        <a class="learn-more" href="#contact">Get Quote →</a>
+      </div>
+      <div class="service-card fade-in" data-cat="outbound">
+        <div class="service-icon">📅</div>
+        <h3>Appointment Setting</h3>
+        <p>Dedicated appointment setters who fill your calendar with qualified meetings — so your sales team can close, not chase.</p>
+        <a class="learn-more" href="#contact">Get Quote →</a>
+      </div>
+      <div class="service-card fade-in" data-cat="backoffice">
+        <div class="service-icon">🗂️</div>
+        <h3>Back Office Support</h3>
+        <p>Data entry, document processing, claims management, order fulfillment and administrative support — with precision and speed.</p>
+        <a class="learn-more" href="#contact">Get Quote →</a>
+      </div>
+      <div class="service-card fade-in" data-cat="digital">
+        <div class="service-icon">📱</div>
+        <h3>Social Media Support</h3>
+        <p>Reputation management and customer care across Facebook, Twitter, Instagram and more — building brand loyalty online.</p>
+        <a class="learn-more" href="#contact">Get Quote →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section id="industries">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:3rem;">
+      <span class="section-label">Industries We Serve</span>
+      <h2 class="section-title">Deep Domain Expertise</h2>
+      <p class="section-sub">Aurevion Global brings specialized knowledge across diverse sectors — delivering industry-specific solutions that drive real results.</p>
+    </div>
+    <div class="industries-grid">
+      <div class="industry-card fade-in">
+        <span class="industry-icon">🛒</span>
+        <h4>E-Commerce</h4>
+        <p>Order support, returns management, cart recovery and seasonal surge handling for online retailers.</p>
+      </div>
+      <div class="industry-card fade-in">
+        <span class="industry-icon">🏥</span>
+        <h4>Healthcare</h4>
+        <p>Patient scheduling, insurance queries, health plan support and HIPAA-compliant data handling.</p>
+      </div>
+      <div class="industry-card fade-in">
+        <span class="industry-icon">🏦</span>
+        <h4>Banking & Finance</h4>
+        <p>Account servicing, fraud alerts, loan queries and regulatory-compliant financial customer support.</p>
+      </div>
+      <div class="industry-card fade-in">
+        <span class="industry-icon">🎓</span>
+        <h4>Education</h4>
+        <p>Student enrollment support, course queries, LMS helpdesk and alumni engagement campaigns.</p>
+      </div>
+      <div class="industry-card fade-in">
+        <span class="industry-icon">✈️</span>
+        <h4>Travel & Hospitality</h4>
+        <p>Booking assistance, itinerary changes, hotel support and 24/7 traveler care services.</p>
+      </div>
+      <div class="industry-card fade-in">
+        <span class="industry-icon">📡</span>
+        <h4>Telecommunications</h4>
+        <p>Billing support, plan upgrades, technical troubleshooting and churn reduction programs.</p>
+      </div>
+      <div class="industry-card fade-in">
+        <span class="industry-icon">💻</span>
+        <h4>Technology</h4>
+        <p>SaaS onboarding, API support, software helpdesk and technical account management.</p>
+      </div>
+      <div class="industry-card fade-in">
+        <span class="industry-icon">🛍️</span>
+        <h4>Retail</h4>
+        <p>Omnichannel customer service, loyalty program support and post-purchase experience management.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:1rem;">
+      <span class="section-label">Our Advantage</span>
+      <h2 class="section-title light">Why Choose Aurevion Global?</h2>
+      <p class="section-sub light">We don't just handle calls — we build relationships, protect your brand and help you scale with confidence.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-in">
+        <span class="why-icon">⏰</span>
+        <h3>24/7 Availability</h3>
+        <p>Round-the-clock operations across all time zones — ensuring your customers always reach a real, helpful voice.</p>
+      </div>
+      <div class="why-card fade-in">
+        <span class="why-icon">🌐</span>
+        <h3>Multilingual Support</h3>
+        <p>Support in English, Hindi and regional languages — breaking language barriers for global customer bases.</p>
+      </div>
+      <div class="why-card fade-in">
+        <span class="why-icon">🎓</span>
+        <h3>Trained Professionals</h3>
+        <p>Rigorously trained agents with domain expertise, communication skills and a customer-first mindset.</p>
+      </div>
+      <div class="why-card fade-in">
+        <span class="why-icon">📊</span>
+        <h3>Quality Assurance</h3>
+        <p>Dedicated QA teams monitoring every interaction — maintaining consistency, compliance and brand standards.</p>
+      </div>
+      <div class="why-card fade-in">
+        <span class="why-icon">💰</span>
+        <h3>Cost-Effective</h3>
+        <p>Up to 60% cost savings vs. in-house teams — without compromising on quality or customer experience.</p>
+      </div>
+      <div class="why-card fade-in">
+        <span class="why-icon">📈</span>
+        <h3>Scalable Solutions</h3>
+        <p>Ramp up or down within days — our infrastructure scales flexibly to match your business demands.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <div class="text-center fade-in" style="margin-bottom:1rem;">
+      <span class="section-label">Client Voices</span>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <p class="section-sub">Trusted by businesses across continents — here's what our partners have to say about working with Aurevion Global.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card fade-in">
+        <div class="stars">★★★★★</div>
+        <div class="quote-mark">"</div>
+        <p class="testi-text">Aurevion Global transformed our customer support operations. Response times dropped by 40% and our CSAT scores hit an all-time high. Exceptional professionalism and commitment.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">JM</div>
+          <div>
+            <div class="testi-name">James Mitchell</div>
+            <div class="testi-role">CEO, ShopNow UK · E-Commerce</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="stars">★★★★★</div>
+        <div class="quote-mark">"</div>
+        <p class="testi-text">The team at Aurevion understood our healthcare compliance requirements from day one. Their agents are thorough, empathetic and always on point. We couldn't be happier with the partnership.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SR</div>
+          <div>
+            <div class="testi-name">Sarah Reynolds</div>
+            <div class="testi-role">Operations Head, MedCare USA · Healthcare</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="stars">★★★★★</div>
+        <div class="quote-mark">"</div>
+        <p class="testi-text">We scaled from 10 to 50 agents in just three weeks during our peak season. Aurevion delivered without missing a beat. The cost savings and quality were both beyond our expectations.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">DK</div>
+          <div>
+            <div class="testi-name">David Kumar</div>
+            <div class="testi-role">Founder, TechStart Canada · Technology</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREERS -->
+<section id="careers">
+  <div class="container">
+    <div class="fade-in" style="margin-bottom:1rem;">
+      <span class="section-label">Join Our Team</span>
+      <h2 class="section-title">Build Your Career with Aurevion</h2>
+      <p class="section-sub">We're growing fast and looking for talented individuals who are passionate about customer excellence. Explore opportunities at our Lucknow HQ.</p>
+    </div>
+    <div class="careers-grid">
+      <div>
+        <div class="job-listing fade-in">
+          <div class="job-header">
+            <div class="job-title">Customer Support Executive</div>
+            <span class="job-badge">Full-Time</span>
+          </div>
+          <div class="job-meta">
+            <span>📍 Lucknow, UP</span>
+            <span>💼 0–2 years exp.</span>
+            <span>🌙 Night Shift Available</span>
+          </div>
+          <p class="job-desc">Handle inbound calls, emails and chats for international clients. Excellent communication skills and a customer-first attitude required.</p>
+          <button class="apply-btn" onclick="document.getElementById('applyForm').scrollIntoView({behavior:'smooth'})">Apply Now</button>
+        </div>
+        <div class="job-listing fade-in">
+          <div class="job-header">
+            <div class="job-title">Technical Support Associate</div>
+            <span class="job-badge">Full-Time</span>
+          </div>
+          <div class="job-meta">
+            <span>📍 Lucknow, UP</span>
+            <span>💼 1–3 years exp.</span>
+            <span>🔧 Technical Background</span>
+          </div>
+          <p class="job-desc">Provide Tier 1/2 technical support to global clients — troubleshooting software, hardware and network issues with proficiency.</p>
+          <button class="apply-btn" onclick="document.getElementById('applyForm').scrollIntoView({behavior:'smooth'})">Apply Now</button>
+        </div>
+        <div class="job-listing fade-in">
+          <div class="job-header">
+            <div class="job-title">Team Leader</div>
+            <span class="job-badge">Senior</span>
+          </div>
+          <div class="job-meta">
+            <span>📍 Lucknow, UP</span>
+            <span>💼 3–5 years exp.</span>
+            <span>👥 Leadership Role</span>
+          </div>
+          <p class="job-desc">Lead a team of 15–20 agents, monitor KPIs, coach performance and drive continuous improvement in quality and productivity.</p>
+          <button class="apply-btn" onclick="document.getElementById('applyForm').scrollIntoView({behavior:'smooth'})">Apply Now</button>
+        </div>
+        <div class="job-listing fade-in">
+          <div class="job-header">
+            <div class="job-title">Quality Analyst</div>
+            <span class="job-badge">Full-Time</span>
+          </div>
+          <div class="job-meta">
+            <span>📍 Lucknow, UP</span>
+            <span>💼 2–4 years exp.</span>
+            <span>📊 Analytical Role</span>
+          </div>
+          <p class="job-desc">Audit calls, emails and chats against quality standards — provide feedback, training inputs and compliance reporting.</p>
+          <button class="apply-btn" onclick="document.getElementById('applyForm').scrollIntoView({behavior:'smooth'})">Apply Now</button>
+        </div>
+      </div>
+      <div id="applyForm">
+        <div class="apply-form-box">
+          <h3 style="font-size:1.4rem;color:white;margin-bottom:0.5rem;">Apply Now</h3>
+          <p style="font-size:14px;color:rgba(255,255,255,0.5);margin-bottom:1.5rem;font-weight:300;">Submit your details and resume — we'll be in touch within 48 hours.</p>
+          <div class="form-group">
+            <label class="form-label">Full Name *</label>
+            <input type="text" class="form-input" placeholder="Your full name" id="app-name">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address *</label>
+            <input type="email" class="form-input" placeholder="your@email.com" id="app-email">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number *</label>
+            <input type="tel" class="form-input" placeholder="+91 XXXXX XXXXX" id="app-phone">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Position Applying For *</label>
+            <select class="form-input" id="app-position">
+              <option value="">Select a position...</option>
+              <option>Customer Support Executive</option>
+              <option>Technical Support Associate</option>
+              <option>Team Leader</option>
+              <option>Quality Analyst</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Cover Note</label>
+            <textarea class="form-input" placeholder="Tell us about yourself and why you want to join Aurevion..." style="min-height:90px;" id="app-note"></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Resume Upload</label>
+            <input type="file" class="form-input" accept=".pdf,.doc,.docx" id="app-resume" style="padding:8px;">
+          </div>
+          <button class="btn-primary" style="width:100%;text-align:center;border:none;font-size:15px;" onclick="submitApplication()">Submit Application</button>
+          <div class="success-msg" id="appSuccess">✅ Application submitted! We'll contact you within 48 hours.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div class="container">
+    <h2>Ready to Elevate Your Customer Experience?</h2>
+    <p>Let's build a customized solution for your business. Talk to our team today — no obligation, just clarity.</p>
+    <a href="#contact" class="btn-dark">Request a Free Consultation</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="fade-in">
+        <span class="section-label">Get In Touch</span>
+        <h3 class="section-title light" style="font-size:2rem;">Let's Talk Business</h3>
+        <p style="font-size:15px;color:rgba(255,255,255,0.6);line-height:1.8;font-weight:300;margin-bottom:2rem;">Whether you have a specific requirement or just want to explore options — our team is ready to help. Reach out and we'll respond within 24 hours.</p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📍</div>
+          <div>
+            <div class="contact-detail-label">Address</div>
+            <div class="contact-detail-text">Bhavya Tower, Lucknow,<br>Uttar Pradesh, India</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">✉️</div>
+          <div>
+            <div class="contact-detail-label">Email</div>
+            <div class="contact-detail-text">info@aurevionglobal.com</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">📞</div>
+          <div>
+            <div class="contact-detail-label">Phone</div>
+            <div class="contact-detail-text">+91 (Available on request)</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🕐</div>
+          <div>
+            <div class="contact-detail-label">Working Hours</div>
+            <div class="contact-detail-text">Mon–Sat: 9:00 AM – 7:00 PM IST<br>Support Operations: 24/7</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">🔢</div>
+          <div>
+            <div class="contact-detail-label">CIN Number</div>
+            <div class="contact-detail-text" style="font-family:monospace;">U62090UP2026PTC244251</div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-in">
+        <div class="contact-form-box">
+          <h3 style="font-family:'Syne',sans-serif;font-size:1.4rem;color:var(--text);margin-bottom:1.5rem;">Send Us a Message</h3>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+            <div class="form-group">
+              <label class="form-label">Full Name *</label>
+              <input type="text" class="form-input" placeholder="John Smith" id="c-name">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address *</label>
+              <input type="email" class="form-input" placeholder="john@company.com" id="c-email">
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+            <div class="form-group">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-input" placeholder="+1 555 0000" id="c-phone">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Company Name</label>
+              <input type="text" class="form-input" placeholder="Your Company" id="c-company">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Service of Interest</label>
+            <select class="form-input" id="c-service">
+              <option value="">Select a service...</option>
+              <option>Inbound Customer Support</option>
+              <option>Outbound Calling</option>
+              <option>Technical Support</option>
+              <option>Lead Generation</option>
+              <option>Email / Chat Support</option>
+              <option>Back Office Support</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message *</label>
+            <textarea class="form-input" placeholder="Tell us about your project, volume, requirements..." id="c-msg"></textarea>
+          </div>
+          <button class="btn-primary" style="width:100%;text-align:center;border:none;font-size:15px;" onclick="submitContact()">Send Message →</button>
+          <div class="success-msg" id="contactSuccess">✅ Thank you! We'll get back to you within 24 hours.</div>
+          <p style="font-size:12px;color:var(--gray);margin-top:1rem;text-align:center;">🔒 Your information is safe and never shared with third parties.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:1rem;text-decoration:none;display:inline-flex;">
+          <div class="logo-mark">AG</div>
+          <div class="logo-text">
+            <span class="logo-name">Aurevion Global</span>
+            <span class="logo-sub">Private Limited</span>
+          </div>
+        </div>
+        <p style="font-size:14px;color:rgba(255,255,255,0.45);line-height:1.8;font-weight:300;max-width:280px;">Premium BPO and customer engagement solutions for global businesses. Registered and operating from Lucknow, India.</p>
+        <div class="cin-badge">CIN: U62090UP2026PTC244251</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.3);margin-top:1rem;">📍 Bhavya Tower, Lucknow, UP, India</p>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#careers">Careers</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Our Services</h5>
+        <ul>
+          <li><a href="#services">Inbound Support</a></li>
+          <li><a href="#services">Outbound Calling</a></li>
+          <li><a href="#services">Technical Support</a></li>
+          <li><a href="#services">Lead Generation</a></li>
+          <li><a href="#services">Email & Chat</a></li>
+          <li><a href="#services">Back Office</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Connect With Us</h5>
+        <ul>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Twitter / X</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">WhatsApp</a></li>
+        </ul>
+        <div style="margin-top:1.5rem;">
+          <h5>Newsletter</h5>
+          <div style="display:flex;gap:0.5rem;margin-top:0.8rem;">
+            <input type="email" placeholder="Enter your email" style="flex:1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:8px;padding:10px 12px;color:white;font-size:13px;font-family:'DM Sans',sans-serif;outline:none;">
+            <button onclick="this.textContent='✓'" style="background:var(--gold);color:var(--navy);border:none;padding:10px 14px;border-radius:8px;font-weight:700;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:13px;">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Aurevion Global Private Limited. All rights reserved. | CIN: U62090UP2026PTC244251</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/" class="whatsapp-btn" title="Chat on WhatsApp">💬</a>
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</button>
+
+<script>
+// Mobile nav toggle
+function toggleNav() {
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+
+// Scroll events
+window.addEventListener('scroll', () => {
+  const st = document.getElementById('scrollTop');
+  if (window.scrollY > 400) st.classList.add('visible');
+  else st.classList.remove('visible');
+
+  // Fade in observer
+  document.querySelectorAll('.fade-in').forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 80) el.classList.add('visible');
+  });
+
+  // Counter animation
+  document.querySelectorAll('.stat-number[data-target]').forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight && !el.dataset.animated) {
+      el.dataset.animated = true;
+      const target = parseInt(el.dataset.target);
+      let cur = 0;
+      const step = Math.ceil(target / 50);
+      const timer = setInterval(() => {
+        cur = Math.min(cur + step, target);
+        el.textContent = cur;
+        if (cur >= target) clearInterval(timer);
+      }, 30);
+    }
+  });
+});
+
+// Services filter
+function filterServices(cat, btn) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#servicesGrid .service-card').forEach(card => {
+    if (cat === 'all' || card.dataset.cat === cat) {
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+
+// Form submissions
+function submitContact() {
+  const name = document.getElementById('c-name').value.trim();
+  const email = document.getElementById('c-email').value.trim();
+  const msg = document.getElementById('c-msg').value.trim();
+  if (!name || !email || !msg) {
+    alert('Please fill in Name, Email and Message fields.');
+    return;
+  }
+  document.getElementById('contactSuccess').style.display = 'block';
+  ['c-name','c-email','c-phone','c-company','c-service','c-msg'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+}
+
+function submitApplication() {
+  const name = document.getElementById('app-name').value.trim();
+  const email = document.getElementById('app-email').value.trim();
+  const pos = document.getElementById('app-position').value;
+  if (!name || !email || !pos) {
+    alert('Please fill in Name, Email and select a Position.');
+    return;
+  }
+  document.getElementById('appSuccess').style.display = 'block';
+  ['app-name','app-email','app-phone','app-note'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+  document.getElementById('app-position').value = '';
+}
+
+// Initial fade trigger
+setTimeout(() => {
+  document.querySelectorAll('.fade-in').forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 80) el.classList.add('visible');
+  });
+}, 100);
+</script>
+</body>
+</html>
